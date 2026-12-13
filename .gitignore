@@ -1,0 +1,5 @@
+build/
+*.exe
+*.o
+a.out
+/ingredients.txt
